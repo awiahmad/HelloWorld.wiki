@@ -1,0 +1,2 @@
+Welcome to Awais's HelloWorld wiki!
+This project is started under the supervision of Mr.Awais Ahmad. This project is running under community contribution funding program. Any questions regarding donations and or accountability should be directed to our finance and compliance officer Mr.Awais Ahmad.
